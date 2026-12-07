@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # FORMA — лендинг дизайн-студии
 
 Учебный проект для практического занятия № 5 «Настройка работы системы контроля версий».
@@ -28,17 +28,16 @@ landing-page/
 
 ## Запуск
 
-Откройте файл `index.html` в браузере. Для публикации используйте GitHub Pages.
+Открываем файл `index.html` в браузере. Для публикации используем GitHub Pages.
 
 ## Публикация на GitHub Pages
 
-1. Создайте публичный репозиторий с названием `landing-page`.
-2. Загрузите в него `index.html`, `style.css` и `README.md`.
-3. Откройте **Settings → Pages**.
-4. В разделе **Build and deployment** выберите **Deploy from a branch**.
-5. Выберите ветку **main** и папку **/(root)**, затем нажмите **Save**.
-6. После публикации сайт будет доступен по адресу `https://ВАШ-ЛОГИН.github.io/landing-page/`.
-=======
+1. Создаём публичный репозиторий с названием `landing`.
+2. Загружаем в него `index.html`, `style.css` и `README.md`.
+3. Открываем Settings - Pages.
+4. В разделе Build and deployment выбираем Deploy from a branch.
+5. Выбираем ветку main и папку /(root), затем нажимаем Save.
+6. После публикации сайт будет доступен по адресу `https://вашлогин.github.io/landing/`.
+
 # landing
 я сигма крутой я сигма сигма сигма сигма
->>>>>>> eecad05d0f8bdaf2a98672f6f48bd8e4359f7af4
